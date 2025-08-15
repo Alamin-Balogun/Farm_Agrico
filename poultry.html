@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farm Agrico</title>
+    <link rel="icon" href="/image/logo.png" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="/CSS/services_details.css" />
+  </head>
+  <body>
+    <div>
+      <!--HEADER-->
+      <div class="header_1">
+        <div>
+          <span style="color: orange">Organic</span> agricultural products right to your table!
+        </div>
+        <div>
+          <a href="#" class="register" id="registerLink">Register</a>
+          <a href="cart.html">
+            <div class="cartzzz-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 0 24 24"
+                width="24px"
+                fill="#e8eaed">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+              </svg>
+              <span id="cartCount" class="cart-count">0</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      </div>
+
+      <!-- Modal -->
+      <div id="registerModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <div class="tab">
+            <button class="tablinks" onclick="openForm(event, 'Login')" id="defaultOpen">
+              Login
+            </button>
+            <button class="tablinks" onclick="openForm(event, 'SignUp')">Sign Up</button>
+          </div>
+          <div id="Login" class="tabcontent">
+            <form id="loginForm">
+              <h2>Login</h2>
+
+              <label for="login-username"> <i class="fas fa-user"></i> Username: </label>
+              <input type="text" id="login-username" name="username" required />
+
+              <label for="user-type"> <i class="fas fa-user-tag"></i> Login As: </label>
+              <select id="user-type" name="user-type" required>
+                <option value="farmer">Farmer</option>
+                <option value="customer">Customer</option>
+              </select>
+
+              <label for="login-password"> <i class="fas fa-lock"></i> Password: </label>
+              <input type="password" id="login-password" name="password" required />
+
+              <div class="remember-me">
+                <input type="checkbox" id="remember-me" name="remember-me" />
+                <label for="remember-me">Remember Me</label>
+                <a href="#" class="forgot-password">Forgot Password?</a>
+              </div>
+
+              <button type="submit">Login</button>
+
+              <div class="alternative-login">
+                <p>Or log in with:</p>
+                <button type="button" class="social-login google">
+                  <i class="fab fa-google"></i> Google
+                </button>
+                <button type="button" class="social-login facebook">
+                  <i class="fab fa-facebook"></i> Facebook
+                </button>
+                <button type="button" class="social-login twitter">
+                  <i class="fab fa-twitter"></i> Twitter
+                </button>
+              </div>
+            </form>
+          </div>
+          <div id="SignUp" class="tabcontent">
+            <form id="registerForm">
+              <h2>Sign Up</h2>
+              <label for="login-username"><i class="fas fa-user"></i> Username:</label>
+              <input type="text" id="login-username" name="username" required />
+
+              <label for="reg-email"><i class="fas fa-envelope"></i> Email:</label>
+              <input type="email" id="reg-email" name="email" required />
+
+              <label for="user-type"> <i class="fas fa-user-tag"></i> SignUp As: </label>
+              <select id="user-type" name="user-type" required>
+                <option value="farmer">Farmer</option>
+                <option value="customer">Customer</option>
+              </select>
+
+              <label for="login-password"><i class="fas fa-lock"></i> Password:</label>
+              <input type="password" id="login-password" name="password" required />
+
+              <div class="remember-me">
+                <input type="checkbox" id="remember-me" name="remember-me" />
+                <label for="remember-me">Remember Me</label>
+                <a href="#" class="forgot-password">Forgot Password?</a>
+              </div>
+
+              <button type="submit">Sign Up</button>
+
+              <div class="alternative-login">
+                <p>Or sign up with:</p>
+                <button type="button" class="social-login google">
+                  <i class="fab fa-google"></i> Google
+                </button>
+                <button type="button" class="social-login facebook">
+                  <i class="fab fa-facebook"></i> Facebook
+                </button>
+                <button type="button" class="social-login twitter">
+                  <i class="fab fa-twitter"></i> Twitter
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="header_2" id="header">
+        <div class="left-links">
+          <a href="index.html">HOME</a>
+          <a href="about.html">ABOUT</a>
+          <a href="services.html">SERVICES</a>
+          <a href="blog.html">BLOG</a>
+        </div>
+        <div class="logo-container">
+          <img alt="Logo" src="/image/logo.png" />
+        </div>
+        <div class="right-links">
+          <a href="gallary.html">GALLERY</a>
+          <a href="shop.html">SHOP</a>
+          <a href="faq.html">F.A.Qs</a>
+          <a href="contacts.html">CONTACTS</a>
+        </div>
+      </div>
+
+      <div class="header_3" id="header">
+        <div class="logo-menu-container">
+          <img alt="Logo" src="/image/logo.png" />
+          <div class="right">
+            <i id="toggle-sidebar-icon" class="fas fa-bars"></i>
+            <a href="#" class="register_2" id="registerLink_2">Register</a>
+            <a href="cart.html"
+            ><div class="cartzzz-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 0 24 24"
+                width="24px"
+                fill="#e8eaed">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+              </svg>
+              <span id="cartzzzCount" class="cartzzz-count">0</span>
+            </div></a
+          >
+          </div>
+        </div>
+        <div id="mySidebar" class="sidebar">
+          <a href="index.html"><i class="fas fa-home"></i> HOME</a>
+          <a href="about.html"><i class="fas fa-info-circle"></i> ABOUT US</a>
+          <a href="services.html"><i class="fas fa-concierge-bell"></i> SERVICES</a>
+          <a href="blog.html"><i class="fas fa-blog"></i> BLOG</a>
+          <a href="gallary.html"><i class="fas fa-images"></i> GALLERY</a>
+          <a href="shop.html"><i class="fas fa-shopping-cart"></i> SHOP</a>
+          <a href="faq.html"><i class="fas fa-question-circle"></i> F.A.Qs</a>
+          <a href="contacts.html"><i class="fas fa-envelope"></i> CONTACTS</a>
+        </div>
+      </div>
+
+      <button id="backToTopBtn" title="Go to top"><i class="fas fa-chevron-up"></i></button>
+
+      <div class="header">
+        <h2 id="htext">Poultry</h2>
+        <p class="hpara">
+          <a href="/index.html" class="home">HOME</a> >
+          <a href="/services.html" class="home">SERVICES</a> > POULTRY
+        </p>
+      </div>
+
+      <!--BODY-->
+      <h2 class="h2">Our Poultry Products</h2>
+      <div class="container-inline">
+        <hr class="inline-hr" />
+        <p id="headliner">Grown with Love</p>
+        <hr class="inline-hr" />
+      </div>
+      <div class="product-container">
+        <div class="product-item">
+          <img src="/image/egg.png" alt="eggs" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">EGGS</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/chicken.png" alt="chicken" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">LOCAL CHICKEN</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/turkey.png" alt="turkey" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">TURKEY</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/boiler.png" alt="boiler" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">BOILERS</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/noiler.png" alt="noiler" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">NOILERS</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/cockrel.png" alt="cockrel" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">COCKREL</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/layer.png" alt="layer" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">LAYERS</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/duck.png" alt="duck" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">DUCK</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+        <div class="product-item">
+          <img src="/image/fowl.png" alt="guiea_fowl" class="product-image" />
+          <div class="product-info">
+            <div class="product-name">GUINEA FOWL</div>
+            <a href="list_farmers.html"><button class="order-button">Order Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!--END BODY-->
+
+      <!--Footer-->
+      <div class="footer">
+        <div class="logo-container" style="padding-right: 50px">
+          <img alt="Logo" src="/image/logo.png" />
+          <p>
+            Our core values guide us in how we conduct ourselves-personally and professionally. In
+            this ever-changing world of agriculture, our core values are constant.
+          </p>
+        </div>
+
+        <div class="column">
+          <div>
+            <h4>SHOPPING</h4>
+            <p>
+              Find a Store<br />
+              Coupons<br />
+              Sales Flyers<br />
+              Catering & Online Ordering<br />
+              Gift Cards<br />
+              Store Departments
+            </p>
+          </div>
+          <div>
+            <h4 id="second_h4">COMPANY</h4>
+            <p>
+              About Farm Agrico<br />
+              Careers<br />
+              Mission & Values<br />
+              Potential Suppliers<br />
+              Investor Relations<br />
+              Newsroom<br />
+              Customer Service
+            </p>
+          </div>
+        </div>
+
+        <div class="column">
+          <div>
+            <h4>EATING & COOKING</h4>
+            <p>
+              Healthy Eating<br />
+              Recipe Collections<br />
+              Special Diets
+            </p>
+          </div>
+          <div>
+            <h4 id="second_h4">ABOUT OUR PRODUCTS</h4>
+            <p>
+              Quality Standards<br />
+              Food Safety<br />
+              Organic Farming
+            </p>
+          </div>
+          <div>
+            <h4 id="second_h4">INVESTORS</h4>
+            <p>Corporate Governance</p>
+          </div>
+        </div>
+
+        <div>
+          <div>
+            <h4 id="second_h4">CONNECT WITH US</h4>
+            <div class="d-flex pt-2">
+              <a
+                title="Twitter"
+                class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+                href="https://www.twitter.com/@al_amin23386">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                title="Facebook"
+                class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+                href="https://www.facebook.com/profile.php?id=100084033967891">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                title="Youtube"
+                class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+                href="https://www.youtube.com/@Alamin-vy3ez">
+                <i class="fab fa-youtube"></i>
+              </a>
+              <a
+                title="Linkedin"
+                class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+                href="">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a
+                title="whatsapp"
+                class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle"
+                href="">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+            <div>
+              <h4 id="second_h4">NEWSLETTER SUBSCRIPTION</h4>
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter Your Email"
+                  aria-label="Enter Your Email"
+                  aria-describedby="button-addon2" />
+                <button class="btn btn-outline-secondary" type="button" id="button-addon2">
+                  Sign Up
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Footer_2-->
+      <div class="footer_2">AncoraThemes © 2024. All rights reserved.</div>
+    </div>
+
+    <!-- Bootstrap JS (optional) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/JS/services_details.js"></script>
+    <script src="/JS/cartcount.js"></script>
+  </body>
+</html>

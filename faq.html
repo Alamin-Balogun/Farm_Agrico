@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farm Agrico</title>
+    <link rel="icon" href="/image/logo.png" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="/CSS/faq.css" />
+  </head>
+  <body>
+    <div>
+      <!--HEADER-->
+      <div class="header_1">
+        <div>
+          <span style="color: orange">Organic</span> agricultural products right to your table!
+        </div>
+        <div>
+          <a href="#" class="register" id="registerLink">Register</a>
+          <a href="cart.html">
+            <div class="cartzzz-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 0 24 24"
+                width="24px"
+                fill="#e8eaed">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path
+                  d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+              </svg>
+              <span id="cartCount" class="cart-count">0</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="registerModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="tab">
+          <button class="tablinks" onclick="openForm(event, 'Login')" id="defaultOpen">
+            Login
+          </button>
+          <button class="tablinks" onclick="openForm(event, 'SignUp')">Sign Up</button>
+        </div>
+        <div id="Login" class="tabcontent">
+          <form id="loginForm">
+            <h2>Login</h2>
+
+            <label for="login-username"> <i class="fas fa-user"></i> Username: </label>
+            <input type="text" id="login-username" name="username" required />
+
+            <label for="user-type"> <i class="fas fa-user-tag"></i> Login As: </label>
+            <select id="user-type" name="user-type" required>
+              <option value="farmer">Farmer</option>
+              <option value="customer">Customer</option>
+            </select>
+
+            <label for="login-password"> <i class="fas fa-lock"></i> Password: </label>
+            <input type="password" id="login-password" name="password" required />
+
+            <div class="remember-me">
+              <input type="checkbox" id="remember-me" name="remember-me" />
+              <label for="remember-me">Remember Me</label>
+              <a href="#" class="forgot-password">Forgot Password?</a>
+            </div>
+
+            <button type="submit">Login</button>
+
+            <div class="alternative-login">
+              <p>Or log in with:</p>
+              <button type="button" class="social-login google">
+                <i class="fab fa-google"></i> Google
+              </button>
+              <button type="button" class="social-login facebook">
+                <i class="fab fa-facebook"></i> Facebook
+              </button>
+              <button type="button" class="social-login twitter">
+                <i class="fab fa-twitter"></i> Twitter
+              </button>
+            </div>
+          </form>
+        </div>
+        <div id="SignUp" class="tabcontent">
+          <form id="registerForm">
+            <h2>Sign Up</h2>
+            <label for="login-username"><i class="fas fa-user"></i> Username:</label>
+            <input type="text" id="login-username" name="username" required />
+
+            <label for="reg-email"><i class="fas fa-envelope"></i> Email:</label>
+            <input type="email" id="reg-email" name="email" required />
+
+            <label for="user-type"> <i class="fas fa-user-tag"></i> SignUp As: </label>
+            <select id="user-type" name="user-type" required>
+              <option value="farmer">Farmer</option>
+              <option value="customer">Customer</option>
+            </select>
+
+            <label for="login-password"><i class="fas fa-lock"></i> Password:</label>
+            <input type="password" id="login-password" name="password" required />
+
+            <div class="remember-me">
+              <input type="checkbox" id="remember-me" name="remember-me" />
+              <label for="remember-me">Remember Me</label>
+              <a href="#" class="forgot-password">Forgot Password?</a>
+            </div>
+
+            <button type="submit">Sign Up</button>
+
+            <div class="alternative-login">
+              <p>Or sign up with:</p>
+              <button type="button" class="social-login google">
+                <i class="fab fa-google"></i> Google
+              </button>
+              <button type="button" class="social-login facebook">
+                <i class="fab fa-facebook"></i> Facebook
+              </button>
+              <button type="button" class="social-login twitter">
+                <i class="fab fa-twitter"></i> Twitter
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="header_2" id="header">
+      <div class="left-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="services.html">SERVICES</a>
+        <a href="blog.html">BLOG</a>
+      </div>
+      <div class="logo-container">
+        <img alt="Logo" src="/image/logo.png" />
+      </div>
+      <div class="right-links">
+        <a href="gallary.html">GALLERY</a>
+        <a href="shop.html">SHOP</a>
+        <a href="faq.html" id="page">F.A.Qs</a>
+        <a href="contacts.html">CONTACTS</a>
+      </div>
+    </div>
+
+    <div class="header_3" id="header">
+      <div class="logo-menu-container">
+        <img alt="Logo" src="/image/logo.png" />
+        <div class="right">
+          <i id="toggle-sidebar-icon" class="fas fa-bars"></i>
+          <a href="#" class="register_2" id="registerLink_2">Register</a>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 0 24 24"
+            width="24px"
+            fill="#e8eaed">
+            <path d="M0 0h24v24H0z" fill="none" />
+            <path
+              d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+          </svg>
+        </div>
+      </div>
+      <div id="mySidebar" class="sidebar">
+        <a href="index.html"><i class="fas fa-home"></i> HOME</a>
+        <a href="about.html"><i class="fas fa-info-circle"></i> ABOUT US</a>
+        <a href="services.html"><i class="fas fa-concierge-bell"></i> SERVICES</a>
+        <a href="blog.html"><i class="fas fa-blog"></i> BLOG</a>
+        <a href="gallary.html"><i class="fas fa-images"></i> GALLERY</a>
+        <a href="shop.html"><i class="fas fa-shopping-cart"></i> SHOP</a>
+        <a href="faq.html" id="faq"><i class="fas fa-question-circle"></i> F.A.Qs</a>
+        <a href="contacts.html"><i class="fas fa-envelope"></i> CONTACTS</a>
+      </div>
+    </div>
+
+    <button id="backToTopBtn" title="Go to top"><i class="fas fa-chevron-up"></i></button>
+
+    <div class="header">
+      <h2 id="htext">Frequently Asked Questions</h2>
+      <p class="hpara"><a href="/index.html" class="home">HOME</a> > F.A.Qs</p>
+    </div>
+
+    <!-- Faq content goes in here -->
+    <main id="main" class="main">
+      <div class="pagetitle">
+        <!-- Page title goes here -->
+      </div>
+      <!-- End Page Title -->
+
+      <section class="section faq">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6">
+              <!-- Basic Questions Card -->
+              <div class="container">
+                <div class="card-basic">
+                  <div class="card-body">
+                    <h5 class="card-title">Basic Questions</h5>
+
+                    <div>
+                      <h6>1. Nisi ut ut exercitationem voluptatem esse sunt rerum?</h6>
+                      <p>
+                        Saepe perspiciatis ea. Incidunt blanditiis enim mollitia qui voluptates. Id
+                        rem nulla tenetur nihil in unde rerum. Quae consequatur placeat qui cumque
+                        earum eius omnis quos.
+                      </p>
+                    </div>
+
+                    <div class="pt-2">
+                      <h6>2. Reiciendis dolores repudiandae?</h6>
+                      <p>
+                        Id ipsam non ut. Placeat doloremque deserunt quia tenetur inventore
+                        laboriosam dolores totam odio. Aperiam incidunt et. Totam ut quos sunt atque
+                        modi molestiae dolorem.
+                      </p>
+                    </div>
+
+                    <div class="pt-2">
+                      <h6>3. Qui qui reprehenderit ut est illo numquam voluptatem?</h6>
+                      <p>
+                        Enim inventore in consequuntur ipsam voluptatem consequatur beatae. Nostrum
+                        consequuntur voluptates et blanditiis.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- F.A.Q Group 1 -->
+              <div class="card">
+                <div class="card-body">
+                  <h5 class="card-title">Laborum dolorem quam porro</h5>
+
+                  <div class="accordion accordion-flush" id="faq-group-1">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsOne-1"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Debitis adipisci eius?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsOne-1"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-1">
+                        <div class="accordion-body">
+                          Ut quasi odit odio totam accusamus vero eius. Nostrum asperiores
+                          voluptatem eos nulla ab dolores est asperiores iure. Quo est quis
+                          praesentium aut maiores. Corrupti sed aut expedita fugit vero dolorem.
+                          Nemo rerum sapiente. A quaerat dignissimos.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsOne-2"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Omnis fugiat quis repellendus?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsOne-2"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-1">
+                        <div class="accordion-body">
+                          In minus quia impedit est quas deserunt deserunt et. Nulla non quo dolores
+                          minima fugiat aut saepe aut inventore. Qui nesciunt odio officia beatae
+                          iusto sed voluptatem possimus quas. Officia vitae sit voluptatem nostrum
+                          a.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsOne-3"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Et occaecati praesentium aliquam modi incidunt?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsOne-3"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-1">
+                        <div class="accordion-body">
+                          Voluptates magni amet enim perspiciatis atque excepturi itaque est. Sit
+                          beatae animi incidunt eum repellat sequi ea saepe inventore. Id et vel et
+                          et. Nesciunt itaque corrupti quia ducimus. Consequatur maiores voluptatum
+                          fuga quod ut non fuga.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsOne-4"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Quo unde eaque vero dolor quis ipsam?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsOne-4"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-1">
+                        <div class="accordion-body">
+                          Numquam ut reiciendis aliquid. Quia veritatis quasi ipsam sed quo ut
+                          eligendi et non. Doloremque sed voluptatem at in voluptas aliquid dolorum.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsOne-5"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Natus sunt quo atque mollitia accusamus?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsOne-5"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-1">
+                        <div class="accordion-body">
+                          Aut necessitatibus maxime quis dolor et. Nihil laboriosam molestiae qui
+                          molestias placeat corrupti non quo accusamus. Nemo qui quis harum enim
+                          sed. Aliquam molestias pariatur delectus voluptas quidem qui rerum id
+                          quisquam. Perspiciatis voluptatem voluptatem eos. Vel aut minus labore at
+                          rerum eos.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- End F.A.Q Group 1 -->
+            </div>
+
+            <div class="col-lg-6">
+              <!-- F.A.Q Group 2 -->
+              <div class="card">
+                <div class="card-body">
+                  <h5 class="card-title">Deserunt ut unde corporis</h5>
+
+                  <div class="accordion accordion-flush" id="faq-group-2">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsTwo-1"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Cumque voluptatem recusandae blanditiis?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsTwo-1"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-2">
+                        <div class="accordion-body">
+                          Ut quasi odit odio totam accusamus vero eius. Nostrum asperiores
+                          voluptatem eos nulla ab dolores est asperiores iure. Quo est quis
+                          praesentium aut maiores. Corrupti sed aut expedita fugit vero dolorem.
+                          Nemo rerum sapiente. A quaerat dignissimos.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsTwo-2"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Provident beatae eveniet placeat est aperiam repellat adipisci?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsTwo-2"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-2">
+                        <div class="accordion-body">
+                          In minus quia impedit est quas deserunt deserunt et. Nulla non quo dolores
+                          minima fugiat aut saepe aut inventore. Qui nesciunt odio officia beatae
+                          iusto sed voluptatem possimus quas. Officia vitae sit voluptatem nostrum
+                          a.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsTwo-3"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Minus aliquam modi id reprehenderit nihil?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsTwo-3"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-2">
+                        <div class="accordion-body">
+                          Voluptates magni amet enim perspiciatis atque excepturi itaque est. Sit
+                          beatae animi incidunt eum repellat sequi ea saepe inventore. Id et vel et
+                          et. Nesciunt itaque corrupti quia ducimus. Consequatur maiores voluptatum
+                          fuga quod ut non fuga.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsTwo-4"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Quaerat qui est iusto asperiores qui est reiciendis eos et?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsTwo-4"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-2">
+                        <div class="accordion-body">
+                          Numquam ut reiciendis aliquid. Quia veritatis quasi ipsam sed quo ut
+                          eligendi et non. Doloremque sed voluptatem at in voluptas aliquid dolorum.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsTwo-5"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Laboriosam asperiores eum?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsTwo-5"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-2">
+                        <div class="accordion-body">
+                          Aut necessitatibus maxime quis dolor et. Nihil laboriosam molestiae qui
+                          molestias placeat corrupti non quo accusamus. Nemo qui quis harum enim
+                          sed. Aliquam molestias pariatur delectus voluptas quidem qui rerum id
+                          quisquam. Perspiciatis voluptatem voluptatem eos. Vel aut minus labore at
+                          rerum eos.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- End F.A.Q Group 2 -->
+              <!-- F.A.Q Group 3 -->
+              <div class="card">
+                <div class="card-body">
+                  <h5 class="card-title">Dolore occaecati ducimus quam</h5>
+                  <div class="accordion accordion-flush" id="faq-group-3">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsThree-1"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Assumenda doloribus est fugiat sint incidunt animi totam nisi?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsThree-1"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-3">
+                        <div class="accordion-body">
+                          Ut quasi odit odio totam accusamus vero eius. Nostrum asperiores
+                          voluptatem eos nulla ab dolores est asperiores iure. Quo est quis
+                          praesentium aut maiores. Corrupti sed aut expedita fugit vero dolorem.
+                          Nemo rerum sapiente. A quaerat dignissimos.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsThree-2"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Consequatur saepe explicabo odio atque nisi?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsThree-2"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-3">
+                        <div class="accordion-body">
+                          In minus quia impedit est quas deserunt deserunt et. Nulla non quo dolores
+                          minima fugiat aut saepe aut inventore. Qui nesciunt odio officia beatae
+                          iusto sed voluptatem possimus quas. Officia vitae sit voluptatem nostrum
+                          a.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsThree-3"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Voluptates vel est fugiat molestiae rem sit eos sint?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsThree-3"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-3">
+                        <div class="accordion-body">
+                          Voluptates magni amet enim perspiciatis atque excepturi itaque est. Sit
+                          beatae animi incidunt eum repellat sequi ea saepe inventore. Id et vel et
+                          et. Nesciunt itaque corrupti quia ducimus. Consequatur maiores voluptatum
+                          fuga quod ut non fuga.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsThree-4"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Ab ipsa cum autem voluptas doloremque velit?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsThree-4"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-3">
+                        <div class="accordion-body">
+                          Numquam ut reiciendis aliquid. Quia veritatis quasi ipsam sed quo ut
+                          eligendi et non. Doloremque sed voluptatem at in voluptas aliquid dolorum.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button
+                          class="accordion-button collapsed"
+                          data-bs-target="#faqsThree-5"
+                          type="button"
+                          data-bs-toggle="collapse">
+                          Aliquam magni ducimus facilis numquam dolorum harum eveniet iusto?
+                        </button>
+                      </h2>
+                      <div
+                        id="faqsThree-5"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#faq-group-3">
+                        <div class="accordion-body">
+                          Aut necessitatibus maxime quis dolor et. Nihil laboriosam molestiae qui
+                          molestias placeat corrupti non quo accusamus. Nemo qui quis harum enim
+                          sed. Aliquam molestias pariatur delectus voluptas quidem qui rerum id
+                          quisquam. Perspiciatis voluptatem voluptatem eos. Vel aut minus labore at
+                          rerum eos.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- End F.A.Q Group 3 -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--Footer-->
+    <div class="footer">
+      <div class="logo-container" style="padding-right: 50px">
+        <img alt="Logo" src="/image/logo.png" />
+        <p>
+          Our core values guide us in how we conduct ourselves-personally and professionally. In
+          this ever-changing world of agriculture, our core values are constant.
+        </p>
+      </div>
+
+      <div class="column">
+        <div>
+          <h4>SHOPPING</h4>
+          <p>
+            Find a Store<br />
+            Coupons<br />
+            Sales Flyers<br />
+            Catering & Online Ordering<br />
+            Gift Cards<br />
+            Store Departments
+          </p>
+        </div>
+        <div>
+          <h4 id="second_h4">COMPANY</h4>
+          <p>
+            About Farm Agrico<br />
+            Careers<br />
+            Mission & Values<br />
+            Potential Suppliers<br />
+            Investor Relations<br />
+            Newsroom<br />
+            Customer Service
+          </p>
+        </div>
+      </div>
+
+      <div class="column">
+        <div>
+          <h4>EATING & COOKING</h4>
+          <p>
+            Healthy Eating<br />
+            Recipe Collections<br />
+            Special Diets
+          </p>
+        </div>
+        <div>
+          <h4 id="second_h4">ABOUT OUR PRODUCTS</h4>
+          <p>
+            Quality Standards<br />
+            Food Safety<br />
+            Organic Farming
+          </p>
+        </div>
+        <div>
+          <h4 id="second_h4">INVESTORS</h4>
+          <p>Corporate Governance</p>
+        </div>
+      </div>
+
+      <div>
+        <div>
+          <h4 id="second_h4">CONNECT WITH US</h4>
+          <div class="d-flex pt-2">
+            <a
+              title="Twitter"
+              class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+              href="https://www.twitter.com/@al_amin23386">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              title="Facebook"
+              class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+              href="https://www.facebook.com/profile.php?id=100084033967891">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              title="Youtube"
+              class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+              href="https://www.youtube.com/@Alamin-vy3ez">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              title="Linkedin"
+              class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle custom-me-1"
+              href="">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              title="whatsapp"
+              class="custom-btn custom-btn-square custom-btn-outline-light custom-rounded-circle"
+              href="">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+          <div>
+            <h4 id="second_h4">NEWSLETTER SUBSCRIPTION</h4>
+            <div class="input-group">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Enter Your Email"
+                aria-label="Enter Your Email"
+                aria-describedby="button-addon2" />
+              <button class="btn btn-outline-secondary" type="button" id="button-addon2">
+                Sign Up
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Footer_2-->
+    <div class="footer_2">AncoraThemes © 2024. All rights reserved.</div>
+
+    <!-- Bootstrap JS (optional) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/JS/faq.js"></script>
+    <script src="/JS/cartcount.js"></script>
+  </body>
+</html>

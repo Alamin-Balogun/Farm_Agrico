@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farm Agrico</title>
+    <link rel="icon" href="/image/logo.png" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="/CSS/farmer_settings.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#"><img alt="Logo" src="/image/logo.png" /></a>
+        <form class="d-flex ms-auto" onsubmit="searchSection(event)">
+          <input
+            class="form-control me-2"
+            type="search"
+            id="search-input"
+            placeholder="Search"
+            aria-label="Search" />
+          <button class="btn custom-search-btn" type="submit">Search</button>
+        </form>
+        <div class="navbar-nav ms-auto search-icon" title="Search" onclick="toggleSearchMenu()">
+          <div class="nav-item">
+            <i class="fas fa-search"></i>
+          </div>
+        </div>
+        <div class="navbar-nav ms-auto" id="bar" title="Toggle Sidebar">
+          <div class="nav-item toggle-sidebar">
+            <i id="toggle-sidebar-icon" class="fas fa-bars"></i>
+          </div>
+        </div>
+        <div class="navbar-nav ms-auto" title="My Profile">
+          <div class="nav-item profile">
+            <img id="profile-img" src="" alt="Profile Image" />
+            <i id="profile-icon" class="fas fa-user-circle"></i>
+            <span class="navbar-text">John Doe</span>
+          </div>
+        </div>
+      </nav>
+      <div class="search-menu" id="search-menu">
+        <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+        <button class="btn custom-search-btn" type="button">Search</button>
+      </div>
+    </header>
+
+    <!-- Side Bar -->
+    <div class="sidebar">
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_dashboard.html"
+            ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_product.html"
+            ><i class="fas fa-seedling"></i> Products</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_upload.html"
+            ><i class="fas fa-upload"></i> Upload Product</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_users.html"
+            ><i class="fas fa-users"></i> Users</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_categories.html"
+            ><i class="fas fa-th-list"></i> Categories</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_blog.html"
+            ><i class="fas fa-edit"></i> Update Blog</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_profile.html"
+            ><i class="fas fa-user"></i> Profile</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="/dashboards/admin_settings.html"
+            ><i class="fas fa-cogs"></i> Settings</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/dashboards/admin_help.html"
+            ><i class="fas fa-question-circle"></i> Help</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-links" href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <h1>Settings</h1>
+      <p><a href="/index.html">Home</a> / Settings</p>
+      <div class="dark-mode-toggle">
+        <label for="darkModeSwitch">Dark Mode</label>
+        <div class="switch">
+          <input type="checkbox" id="darkModeSwitch" />
+          <label for="darkModeSwitch"></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2024 Farm Agrico. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS (optional) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/JS/farmer_settings.js"></script>
+  </body>
+</html>

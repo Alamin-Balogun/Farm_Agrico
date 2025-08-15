@@ -1,0 +1,612 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: "Crimson Text", serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar {
+  position: fixed;
+  top: 100px;
+  bottom: 0;
+  left: 0;
+  width: 250px;
+  background-color: #f8f9fa;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  padding-top: 20px;
+  overflow-y: auto;
+}
+
+.content {
+  margin-left: 250px;
+  padding: 20px;
+  flex: 1;
+  background-color: #f0f2f5;
+}
+
+/* For small screens, display sidebar as overlay */
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+    z-index: 1000;
+  }
+
+  .sidebar.overlay {
+    display: block;
+    position: fixed;
+    width: 250px;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #f8f9fa;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}
+
+/* For larger screens, display sidebar as normal */
+@media (min-width: 993px) {
+  .sidebar {
+    display: block;
+  }
+  #bar {
+    display: none;
+  }
+}
+
+.navbar-brand img {
+  height: 60px;
+}
+
+.header .navbar {
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .navbar-brand {
+  padding: 0;
+}
+
+.navbar .form-control {
+  width: auto;
+  display: inline-block;
+}
+
+.custom-search-btn {
+  background-color: #e9ecef;
+  border-color: rgb(203, 158, 73);
+  color: #fff;
+}
+
+.custom-search-btn:hover {
+  background-color: rgb(203, 158, 73);
+  color: #fff;
+}
+
+.navbar .toggle-sidebar {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.navbar .toggle-sidebar i {
+  font-size: 24px;
+  color: #000;
+}
+
+.sidebar.hidden {
+  display: none;
+}
+
+.content.expanded {
+  margin-left: 0;
+}
+
+.navbar .navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .profile {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .profile img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.navbar .profile i {
+  font-size: 40px;
+  margin-right: 10px;
+}
+
+.navbar .profile .navbar-text {
+  margin-left: 10px;
+  font-size: 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 1500px) {
+  .header {
+    height: 100px;
+  }
+
+  .navbar-brand img {
+    height: 70px;
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 50px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .navbar .profile .navbar-text {
+    font-size: 1.5rem;
+  }
+
+  .navbar .search-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .header {
+    height: 100px;
+  }
+
+  .navbar-brand img {
+    height: 70px;
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 45px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .navbar .profile .navbar-text {
+    font-size: 1.5rem;
+  }
+
+  .navbar .form-control,
+  .navbar .custom-search-btn {
+    display: none; /* Hide search input and button */
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+    font-size: 25px; /* Size of the search icon */
+    color: #000;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 100px;
+  }
+
+  .navbar-brand img {
+    height: 70px;
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 45px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .navbar .profile .navbar-text {
+    display: none;
+    font-size: 0.9rem;
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+    font-size: 25px; /* Size of the search icon */
+    color: #000;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    height: 70px; /* Adjusted size for extra small screens */
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 40px; /* Ensure profile icon and image are still visible */
+    width: 40px;
+    height: 40px;
+  }
+
+  .navbar .form-control,
+  .navbar .custom-search-btn {
+    display: none; /* Hide search input and button */
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+    font-size: 20px; /* Size of the search icon */
+    color: #000;
+  }
+
+  .navbar .toggle-sidebar {
+    display: none; /* Hide sidebar toggle for extra small screens */
+  }
+}
+
+/* Search icon hidden for larger screens */
+
+/* Additional styles for the search menu */
+.search-menu {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  display: none;
+  padding: 10px;
+  z-index: 2000;
+}
+
+.search-menu input {
+  width: 200px;
+  margin-bottom: 10px;
+}
+
+.search-menu .btn {
+  width: 100%;
+}
+
+.sidebar .nav-link {
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  color: #000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar .nav-links {
+  margin-top: 100px;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: red;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #e9ecef;
+  color: rgb(203, 158, 73);
+}
+
+.sidebar .nav-links:hover {
+  background-color: #e9ecef;
+  color: rgb(204, 70, 70);
+}
+
+.sidebar .nav-link.active {
+  background-color: rgb(203, 158, 73);
+  color: #fff;
+}
+
+.sidebar .nav-link i {
+  margin-right: 10px;
+}
+
+.sidebar .nav-links i {
+  margin-right: 10px;
+}
+
+.content a {
+  color: rgb(149, 115, 50);
+  text-decoration: none;
+}
+
+.content a:hover {
+  color: rgb(203, 158, 73);
+}
+
+/* Profile Section */
+.profile .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 100px; /* Increase bottom padding to accommodate footer */
+}
+
+.profile .card {
+  border: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-card {
+  text-align: center;
+}
+
+.profile-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 20px; /* Increase margin for more spacing */
+}
+
+.profile-card h2 label {
+  color: rgb(203, 158, 73);
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 10px; /* Adjust margin for spacing */
+}
+
+.profile-card h3 {
+  font-size: 25px;
+  font-weight: 300;
+  color: gray;
+  margin-bottom: 15px; /* Adjust margin for spacing */
+}
+
+.profile-card .social-links {
+  display: flex; /* Display the links in a row */
+  justify-content: center; /* Center the links horizontally */
+  align-items: center; /* Center the links vertically */
+  margin-top: 20px; /* Increase margin for spacing */
+}
+
+.profile-card .social-links a {
+  margin: 0 15px; /* Increase margin around social links */
+  font-size: 1.5rem;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.profile-card .social-links a:hover {
+  color: rgb(203, 158, 73);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .profile-card img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-card h2 {
+    font-size: 24px;
+    margin-bottom: 8px; /* Adjust margin for smaller screens */
+  }
+
+  .profile-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px; /* Adjust margin for smaller screens */
+  }
+
+  .profile-card .social-links a {
+    font-size: 1.2rem;
+    margin: 0 10px; /* Adjust margin for smaller screens */
+  }
+}
+
+/* Example CSS */
+.card {
+  margin: 20px 0;
+}
+
+.card-title {
+  padding-bottom: 20px;
+  padding-top: 10px;
+  color: rgb(203, 158, 73);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.card .row {
+  padding-bottom: 15px;
+}
+
+.card-body {
+  padding: 40px;
+}
+
+.nav-tabs {
+  margin-bottom: 20px;
+}
+
+.nav-tabs-bordered .nav-link {
+  border: 1px solid #ddd;
+  border-radius: 5px 5px 0 0;
+  color: rgb(203, 158, 73);
+}
+
+.nav-tabs-bordered .nav-link.active {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #fff;
+}
+
+.tab-content {
+  border: none #ddd;
+  border-top: 0;
+  padding: none;
+  border-radius: 0 0 5px 5px;
+}
+
+.profile-overview .row,
+.profile-edit .row,
+.profile-settings .row,
+.profile-change-password .row {
+  margin-bottom: 15px;
+}
+
+.label {
+  color: rgb(203, 158, 73);
+  font-weight: 400;
+}
+
+.form-control {
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Custom Adjustments */
+.section {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.section .profile {
+  flex: 1 1 30%;
+  max-width: 30%;
+}
+
+.section .tab-content-wrapper {
+  flex: 1 1 70%;
+  max-width: 70%;
+}
+
+@media (max-width: 768px) {
+  .section .profile,
+  .section .tab-content-wrapper {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+.footer {
+  background-color: #f8f9fa;
+  text-align: center;
+  padding: 10px 0;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  z-index: 1000; /* Ensure the footer is above other content */
+}
+
+/* Ensure enough bottom padding for the main content */
+body,
+.content {
+  padding-bottom: 40px; /* Adjust this value based on the height of your footer */
+}
+
+/* Common styles for stat container */
+.stat-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 70px;
+  margin-bottom: 20px;
+}
+
+/* For small screens */
+@media (max-width: 575px) {
+  .stat-box {
+    flex-basis: calc(50% - 10px);
+    margin-bottom: 10px;
+  }
+}
+
+/* For medium screens */
+@media (min-width: 576px) and (max-width: 991px) {
+  .stat-box {
+    flex-basis: calc(33.33% - 10px);
+    margin-bottom: 10px;
+  }
+}
+
+/* For large screens */
+@media (min-width: 992px) {
+  .stat-box {
+    flex-basis: calc(25% - 10px);
+    margin-bottom: 10px;
+  }
+}
+
+.stat-box {
+  flex: 1;
+  margin: 10px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.stat-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.stat-box i {
+  font-size: 3rem;
+  color: rgb(149, 115, 50);
+}
+
+.stat-box .stat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-box .stat-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.stat-box .stat-value {
+  font-size: 1.5rem;
+}
+
+.stat-box.total-sales .stat-icon {
+  background-color: wheat;
+}
+
+.stat-box.orders-received .stat-icon {
+  background-color: wheat;
+}
+
+.stat-box.products-uploaded .stat-icon {
+  background-color: wheat;
+}

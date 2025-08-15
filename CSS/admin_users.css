@@ -1,0 +1,424 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: "Crimson Text",  serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  height: 100px;
+  display: flex;
+  align-items: center;
+}
+.sidebar {
+  position: fixed;
+  top: 100px;
+  bottom: 0;
+  left: 0;
+  width: 250px;
+  background-color: #f8f9fa;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  padding-top: 20px;
+  overflow-y: auto;
+}
+.content {
+  margin-left: 250px;
+  padding: 20px;
+  flex: 1;
+  background-color: #f0f2f5;
+}
+.navbar-brand img {
+  height: 80px;
+}
+.header .navbar {
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .navbar-brand {
+  padding: 0;
+}
+.navbar .toggle-sidebar {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.navbar .toggle-sidebar i {
+  font-size: 24px;
+  color: #000;
+}
+.content.expanded {
+  margin-left: 0;
+}
+.sidebar.hidden {
+  display: none;
+}
+.navbar .form-control {
+  width: auto;
+  display: inline-block;
+}
+.custom-search-btn {
+  background-color: #e9ecef; /* Replace with your preferred color */
+  border-color: rgb(203, 158, 73);
+  color: #fff;
+}
+.custom-search-btn:hover {
+  background-color: rgb(203, 158, 73); /* Slightly darker shade for hover effect */
+  color: #fff;
+}
+.navbar .navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+}
+.navbar .profile {
+  display: flex;
+  align-items: center;
+}
+.navbar .profile img {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  display: none;
+}
+.navbar .profile i {
+  font-size: 50px;
+  margin-right: 10px;
+}
+.navbar .profile .navbar-text {
+  margin-left: 10px;
+  font-size: 1.2rem;
+}
+.sidebar .nav-link {
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  color: #000;
+  transition: background-color 0.3s, color 0.3s;
+}
+.sidebar .nav-links {
+  margin-top: 100px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: red;
+  transition: background-color 0.3s, color 0.3s;
+}
+.sidebar .nav-link:hover {
+  background-color: #e9ecef;
+  color: rgb(203, 158, 73);
+}
+.sidebar .nav-links:hover {
+  background-color: #e9ecef;
+  color: rgb(204, 70, 70);
+}
+.sidebar .nav-link.active {
+  background-color: rgb(203, 158, 73);
+  color: #fff;
+}
+.sidebar .nav-link i {
+  margin-right: 10px;
+}
+.sidebar .nav-links i {
+  margin-right: 10px;
+}
+.content h1 {
+  margin-top: 0;
+}
+.content a {
+  color: rgb(149, 115, 50);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.content a:hover {
+  color: rgb(203, 158, 73);
+}
+.footer {
+  background-color: #f8f9fa;
+  text-align: center;
+  padding: 10px 0;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+.top-selling-container {
+  background-color: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 70px;
+  margin-left: 15px;
+  margin-right: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.top-selling-container h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.top-item {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 10px;
+  gap: 30px;
+  overflow-x: auto; /* Enable horizontal scrolling */
+  -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on iOS devices */
+  scrollbar-width: thin; /* Adjust scrollbar width for consistency */
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.label {
+  flex: 1;
+  font-weight: bold; /* Make the label bold */
+  width: 200px;
+}
+
+.top-item .value {
+  flex: 1;
+  margin-top: 25px;
+}
+
+.top-selling-container img {
+  width: 100px; /* Adjust the width as needed */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 8px; /* Apply border radius for rounded corners */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a shadow for depth */
+}
+.delete-button {
+  margin-top: 40px;
+}
+
+/* Responsive design */
+/* For small screens, display sidebar as overlay */
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+    z-index: 1000;
+  }
+
+  .sidebar.overlay {
+    display: block;
+    position: fixed;
+    width: 250px;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #f8f9fa;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}
+
+/* For larger screens, display sidebar as normal */
+@media (min-width: 993px) {
+  .sidebar {
+    display: block;
+  }
+  #bar {
+    display: none;
+  }
+}
+
+@media (max-width: 1500px) {
+  .header {
+    height: 100px;
+  }
+
+  .navbar-brand img {
+    height: 70px;
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 50px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .navbar .profile .navbar-text {
+    font-size: 1.5rem;
+  }
+
+  .navbar .search-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .header {
+    height: 100px;
+  }
+
+  .navbar-brand img {
+    height: 70px;
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 45px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .navbar .profile .navbar-text {
+    font-size: 1.5rem;
+  }
+
+  .navbar .form-control,
+  .navbar .custom-search-btn {
+    display: none; /* Hide search input and button */
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+    font-size: 25px; /* Size of the search icon */
+    color: #000;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 100px;
+  }
+
+  .navbar-brand img {
+    height: 70px;
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 45px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .navbar .profile .navbar-text {
+    display: none;
+    font-size: 0.9rem;
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+    font-size: 25px; /* Size of the search icon */
+    color: #000;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    height: 70px; /* Adjusted size for extra small screens */
+  }
+
+  .navbar .profile img,
+  .navbar .profile i {
+    font-size: 40px; /* Ensure profile icon and image are still visible */
+    width: 40px;
+    height: 40px;
+  }
+
+  .navbar .form-control,
+  .navbar .custom-search-btn {
+    display: none; /* Hide search input and button */
+  }
+
+  .navbar .search-icon {
+    display: inline-block;
+    font-size: 20px; /* Size of the search icon */
+    color: #000;
+  }
+
+  .navbar .toggle-sidebar {
+    display: none; /* Hide sidebar toggle for extra small screens */
+  }
+}
+
+/* Search icon hidden for larger screens */
+
+/* Additional styles for the search menu */
+.search-menu {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  display: none;
+  padding: 10px;
+  z-index: 2000;
+}
+
+.search-menu input {
+  width: 200px;
+  margin-bottom: 10px;
+}
+
+.search-menu .btn {
+  width: 100%;
+}
+
+/* Enable horizontal scrolling on small screens */
+@media (max-width: 767px) {
+  .top-item {
+    gap: 30px;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on iOS devices */
+    scrollbar-width: thin; /* Adjust scrollbar width for consistency */
+  }
+
+  /* Hide scrollbar on non-touch devices */
+  .top-item::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Ensure rows take up full width */
+  .row {
+    min-width: 100%; /* Each row takes up full width */
+  }
+}
+
+@media (max-width: 1450px) {
+  .top-item {
+    gap: 30px;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on iOS devices */
+    scrollbar-width: thin; /* Adjust scrollbar width for consistency */
+  }
+
+  /* Hide scrollbar on non-touch devices */
+  .top-item::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Ensure rows take up full width */
+  .row {
+    min-width: 30%; /* Each row takes up full width */
+  }
+}

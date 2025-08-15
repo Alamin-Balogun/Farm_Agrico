@@ -1,0 +1,1490 @@
+/*HREADER_!*/
+/* Import the font family */
+body {
+  font-family: "Crimson Text",  serif;
+}
+
+.register {
+  color: rgb(203, 158, 73);
+  text-decoration: none;
+  margin-left: 15px;
+}
+.register:hover {
+  color: #ffff;
+}
+.header_1 {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: wheat;
+  padding: 10px 100px;
+}
+
+.cartzzz-icon {
+  position: relative;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: rgb(203, 158, 73);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.cartzzz-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: rgb(203, 158, 73);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.cartzzz-icon {
+  position: relative;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: rgb(203, 158, 73);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.cartzzz-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: rgb(203, 158, 73);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Modal styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1001; /* Adjusted z-index to be higher than the header_2 */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  overflow: hidden; /* Prevent scrolling within the modal */
+}
+
+.modal-content {
+  position: relative;
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 400px;
+  height: 100%; /* Ensure modal doesn't overflow vertically */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.close {
+  position: absolute;
+  margin-top: 35px;
+  top: 10px;
+  right: 20px;
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+}
+
+.tab {
+  margin-top: 20px;
+  overflow: hidden;
+  border-bottom: 1px solid rgb(203, 158, 73);
+}
+
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+  font-size: 17px;
+}
+
+.tab button:hover {
+  background-color: wheat;
+}
+
+.tab button.active {
+  background-color: rgb(203, 158, 73);
+}
+
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border-top: none;
+  flex-grow: 1;
+  overflow-y: auto; /* Enable vertical scrolling within the tab content */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-top: 10px;
+}
+
+form input,
+form select {
+  margin-top: 5px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: rgb(203, 158, 73);
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: wheat;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.remember-me input {
+  margin-right: 10px;
+}
+
+.forgot-password {
+  margin-top: 10px;
+  margin-left: 80px;
+  color: rgb(203, 158, 73);
+  text-decoration: none;
+  align-self: flex-end;
+}
+
+.forgot-password:hover {
+  color: #333;
+  text-decoration: underline;
+}
+
+.alternative-login {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.alternative-login p {
+  margin-bottom: 10px;
+}
+
+.social-login {
+  background-color: #f1f1f1;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+.social-login.google {
+  color: #db4437;
+}
+
+.social-login.facebook {
+  color: #3b5998;
+}
+
+.social-login.twitter {
+  color: #1da1f2;
+}
+
+/* Dropdown styling */
+form select {
+  margin-top: 5px;
+  padding: 8px;
+  font-size: 16px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .header_1 {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .header_2 {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  .left-links,
+  .right-links {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+  }
+
+  #backToTopBtn {
+    bottom: 10px;
+    right: 10px;
+  }
+}
+
+.header_2 {
+  position: -webkit-sticky; /* For Safari */
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: adds a shadow for better separation */
+}
+
+.header {
+  background-color: rgb(140, 208, 140);
+  height: 300px;
+  text-align: center;
+  padding-top: 100px;
+}
+
+#htext {
+  font-weight: bold;
+  font-size: 40px;
+  color: #fff;
+}
+
+.home {
+  text-decoration: none;
+  color: #fff;
+}
+
+#about {
+  color: #ffffff;
+  padding: 5px 10px;
+  background-color: rgb(203, 158, 73);
+  border-radius: 5px;
+}
+
+.home:hover {
+  color: wheat;
+}
+
+.hpara {
+  padding-top: 10px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 10px;
+}
+/* styles.css */
+
+/* Style for the paragraph */
+.paragraph {
+  padding-top: 100px;
+  font-size: 18px; /* Adjust font size */
+  color: white; /* Change text color to white */
+  margin: 0; /* Remove default margin */
+  font-family: "satisfy", cursive;
+}
+
+#headliner {
+  font-family: "satisfy", cursive;
+}
+/* Style for the h1 */
+.text {
+  font-weight: bold; /* Make the text bold */
+  line-height: 1.2; /* Adjust line height for better readability */
+  color: white; /* Change text color to white */
+  margin: 0; /* Remove default margin */
+}
+
+/* Ensure word "Product" is on a new line */
+.break-word {
+  display: block;
+}
+
+.header_2 .left-links,
+.header_2 .right-links {
+  display: flex;
+  align-items: center;
+}
+.header_2 .left-links a,
+.header_2 .right-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s, background-color 0.3s, padding 0.3s;
+}
+.header_2 .left-links a:hover,
+.header_2 .right-links a:hover {
+  color: #ffffff;
+  padding: 5px 10px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 5px;
+}
+.header_2 .logo-container {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+.header_2 .logo-container img {
+  height: 100px;
+}
+
+@media (max-width: 992px) {
+  .left-links a {
+    font-size: 15px; /* Smaller font size for tablets */
+  }
+  .right-links a {
+    font-size: 15px;
+  }
+  .header_2 .logo-container img {
+    height: 50px;
+  }
+}
+
+@media (max-width: 992px) {
+  .left-links a {
+    font-size: 15px; /* Smaller font size for tablets */
+  }
+  .right-links a {
+    font-size: 15px;
+  }
+  .header_2 .logo-container img {
+    height: 50px;
+  }
+}
+
+@media (max-width: 992px) {
+  .header_2 {
+    display: none;
+  }
+  .header_1 {
+    display: none;
+  }
+}
+
+/* CSS for header styling */
+/* CSS for header styling */
+.header_3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.logo-menu-container {
+  display: flex;
+  align-items: right;
+  width: 100%;
+  justify-content: space-between;
+}
+.logo {
+  margin-right: auto;
+}
+
+.logo-menu-container img {
+  width: 15%;
+  height: auto;
+  padding: 10px;
+}
+
+.register_2 {
+  color: rgb(203, 158, 73);
+  text-decoration: none;
+  margin-left: 15px;
+}
+.register_2:hover {
+  color: wheat;
+}
+
+#toggle-sidebar-icon {
+  background-color: rgb(203, 158, 73);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#toggle-sidebar-icon:hover {
+  background-color: wheat;
+}
+
+.right {
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.menu-links {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.menu-links a {
+  color: #e8eaed;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.menu-links a:hover {
+  text-decoration: underline;
+}
+
+/* CSS for the sidebar */
+.sidebar {
+  display: none; /* Initially hidden */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background-color: wheat;
+  color: #fff;
+  overflow-x: hidden;
+  padding-top: 20px;
+  z-index: 1000;
+}
+
+.sidebar a {
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #fff;
+  display: block;
+}
+
+.sidebar a:hover {
+  background-color: #cfcfcf;
+}
+
+@media (max-width: 576px) {
+  .logo-menu-container img {
+    width: 25%;
+    height: auto;
+    padding: 10px;
+  }
+}
+
+@media (min-width: 992px) {
+  .header_3 {
+    display: none;
+  }
+}
+
+#backToTopBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 15px;
+  border: none;
+  outline: none;
+  background-color: rgb(203, 158, 73);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  width: 50px;
+  height: 50px;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  transition: opacity 0.3s;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  border-radius: 50%;
+}
+#backToTopBtn:hover {
+  background-color: wheat;
+}
+
+/*Growth*/
+
+/*We provide high-quality organic products*/
+.provide {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px;
+  gap: 20px;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+
+.provide > div {
+  height: 100%;
+}
+
+.text-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 600px; /* Adjust max-width for better control */
+  margin: 0 auto; /* Center content on smaller screens */
+}
+
+.image-button-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  max-width: 600px;
+  justify-content: center;
+  width: 100%;
+  /* Adjust max-width for better control */
+  margin: 0 auto; /* Center content on smaller screens */
+}
+
+.image-button-container img {
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  height: 450px;
+  cursor: pointer;
+}
+
+.image-button-container button:hover .food {
+  color: white;
+}
+
+.graph {
+  text-align: center;
+}
+
+.container-inline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 50px;
+}
+
+.inline-hr {
+  width: 8%;
+  height: 1px;
+  border: none;
+  background-color: orange;
+  margin: 0 10px;
+}
+
+#headliner {
+  margin: 0;
+  color: orange; /* Set the text color to orange */
+  font-family: "Pacifico", cursive; /* Apply Pacifico font to h2 elements */
+}
+
+a {
+  text-decoration: none;
+}
+
+.words {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 5px;
+  font-size: 15px;
+  color: #555;
+  margin: 0 5px;
+}
+
+.line {
+  width: 4%;
+  height: 3px;
+  border: none;
+  background-color: rgb(140, 208, 140);
+  margin: 0 10px;
+  margin-bottom: 10px;
+}
+
+.split-text::after {
+  font-size: 48px;
+  color: rgb(203, 158, 73);
+  content: "We provide \A high-quality organic \A products";
+  white-space: pre;
+  display: block;
+  text-align: center;
+}
+
+.food {
+  color: rgb(203, 158, 73);
+}
+
+.more {
+  padding: 10px 50px;
+  width: 45%;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  background-color: rgb(203, 158, 73);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+.more:hover {
+  background-color: wheat;
+  color: #ffffff;
+}
+
+.more:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 87, 34, 0.4);
+}
+
+.text-content .more {
+  display: block;
+  margin: 0 auto;
+}
+
+/* General responsiveness for most devices */
+@media (max-width: 1024px) {
+  .provide {
+    padding: 50px;
+    gap: 20px;
+  }
+
+  .text-content,
+  .image-button-container {
+    max-width: 600px; /* Full width on smaller screens */
+    width: 100%;
+    margin: 0 auto; /* Center align */
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .image-button-container button {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+  }
+
+  .image-button-container img {
+    height: 415px;
+  }
+}
+
+@media (max-width: 768px) {
+  .provide {
+    padding: 30px;
+    flex-direction: column; /* Stack content vertically */
+  }
+
+  .text-content {
+    padding-bottom: 20px; /* Add some spacing */
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .image-button-container button {
+    height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .provide {
+    padding: 20px;
+  }
+
+  .split-text::after {
+    font-size: 24px; /* Reduce font size for smaller screens */
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%; /* Full width buttons */
+    font-size: 16px;
+  }
+}
+
+/* iPhone SE (375px x 667px) */
+@media (max-width: 375px) {
+  .provide {
+    padding: 15px;
+  }
+
+  .split-text::after {
+    font-size: 20px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* iPhone XR (414px x 896px), iPhone 12 Pro Max (428px x 926px), iPhone 14 Pro Max (430px x 932px) */
+@media (max-width: 430px) {
+  .provide {
+    padding: 20px;
+  }
+
+  .split-text::after {
+    font-size: 22px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* Pixel 7 (412px x 915px) */
+@media (max-width: 412px) {
+  .provide {
+    padding: 18px;
+  }
+
+  .split-text::after {
+    font-size: 22px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* Samsung Galaxy S8+ (360px x 740px) */
+@media (max-width: 360px) {
+  .provide {
+    padding: 15px;
+  }
+
+  .split-text::after {
+    font-size: 20px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* Samsung Galaxy S20 Ultra (320px x 1280px) */
+@media (max-width: 320px) {
+  .provide {
+    padding: 10px;
+  }
+
+  .split-text::after {
+    font-size: 18px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 12px;
+  }
+}
+
+/* iPad Mini (768px x 1024px), iPad Air (820px x 1180px), iPad Pro (1024px x 1366px) */
+@media (max-width: 1024px) {
+  .provide {
+    padding: 30px;
+  }
+
+  .text-content,
+  .image-button-container {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .split-text::after {
+    font-size: 30px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+/* Surface Pro 7 (912px x 1368px) */
+@media (max-width: 912px) {
+  .provide {
+    padding: 25px;
+  }
+
+  .split-text::after {
+    font-size: 28px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+/* Surface Duo (540px x 720px) */
+@media (max-width: 540px) {
+  .provide {
+    padding: 20px;
+  }
+
+  .split-text::after {
+    font-size: 26px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+/* Galaxy Z Fold 5 (373px x 819px) */
+@media (max-width: 373px) {
+  .provide {
+    padding: 15px;
+  }
+
+  .split-text::after {
+    font-size: 20px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* Asus ZenBook Fold (1920px x 1280px) */
+@media (max-width: 1920px) {
+  .provide {
+    padding: 40px;
+  }
+
+  .split-text::after {
+    font-size: 48px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 18px;
+  }
+}
+
+/* Samsung Galaxy A51/71 (412px x 915px) */
+@media (max-width: 412px) {
+  .provide {
+    padding: 18px;
+  }
+
+  .split-text::after {
+    font-size: 22px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* Nest Hub (1024px x 600px) */
+@media (max-width: 1024px) {
+  .provide {
+    padding: 20px;
+  }
+
+  .split-text::after {
+    font-size: 30px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+/* Nest Hub Max (1280px x 800px) */
+@media (max-width: 1280px) {
+  .provide {
+    padding: 25px;
+  }
+
+  .split-text::after {
+    font-size: 32px;
+  }
+
+  .graph {
+    text-align: center;
+  }
+
+  .more {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+/*We Grow Best Products*/
+
+.best {
+  position: relative;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  background-color: #555;
+}
+
+.picture {
+  width: 100%;
+  height: 500px; /* Maintain aspect ratio */
+}
+
+.over {
+  position: absolute;
+  width: 80%; /* Use percentage for responsive scaling */
+  max-width: 700px; /* Ensure it doesn't exceed this size */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgb(149, 115, 50);
+  color: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-sizing: border-box; /* Include padding in element's total width and height */
+  text-align: center; /* Center text for better readability on small screens */
+}
+
+.over h2 {
+  margin-top: 0;
+  font-size: 2.5em; /* Relative font size for scalability */
+  padding-bottom: 20px;
+}
+
+.over p {
+  font-family: "Pacifico", cursive;
+  font-size: 1.5em;
+  color: black;
+  margin: 0;
+  padding: 0;
+}
+
+.button {
+  background-color: rgb(203, 158, 73);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: wheat;
+}
+
+/* General responsiveness for most devices */
+@media (max-width: 1024px) {
+  .over {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .over h2 {
+    font-size: 2em;
+  }
+
+  .over p {
+    font-size: 1.2em;
+  }
+
+  .button {
+    padding: 8px 16px;
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 768px) {
+  .over {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .over h2 {
+    font-size: 1.8em;
+  }
+
+  .over p {
+    font-size: 1em;
+  }
+
+  .button {
+    padding: 7px 14px;
+    font-size: 0.85em;
+  }
+}
+
+@media (max-width: 576px) {
+  .over {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .over h2 {
+    font-size: 1.5em;
+  }
+
+  .over p {
+    font-size: 0.9em;
+  }
+
+  .button {
+    padding: 6px 12px;
+    font-size: 0.8em;
+  }
+}
+
+@media (max-width: 375px) {
+  .over {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .over h2 {
+    font-size: 1.2em;
+    padding-bottom: 15px;
+  }
+
+  .over p {
+    font-size: 0.8em;
+  }
+
+  .button {
+    padding: 5px 10px;
+    font-size: 0.75em;
+  }
+}
+
+/* Responsive styles */
+/* iPhone SE */
+
+.container {
+  width: 100%;
+  max-width: 10000px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: wheat;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.c-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.profiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.profile {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 260px;
+  overflow: hidden;
+  margin: 20px;
+}
+
+.image-container {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info {
+  padding: 20px;
+}
+
+.info h2 {
+  margin: 10px 0;
+  font-size: 1.5em;
+}
+
+.info p {
+  color: #777;
+  margin: 10px 0;
+}
+
+.social-media {
+  margin-top: 10px;
+}
+
+.social-media a {
+  margin-right: 10px;
+}
+
+.social-media img {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(140, 208, 140);
+  padding: 5px 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+  border-radius: 5px;
+}
+
+.custom-btn {
+  font-weight: 500;
+  transition: 0.5s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* Custom Button Size and Shape */
+.custom-btn-square {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: normal;
+}
+
+/* Custom Button Outline and Color */
+.custom-btn-outline-light {
+  color: #ffffff;
+  background-color: rgb(149, 115, 50);
+  border-color: #ffffff;
+}
+
+.custom-btn-outline-light:hover {
+  color: rgb(149, 115, 50);
+  background-color: #ffffff;
+  border-color: rgb(149, 115, 50);
+}
+
+/* Custom Rounded Circle */
+.custom-rounded-circle {
+  border-radius: 50% !important;
+}
+
+/* Custom Margins */
+.custom-me-1 {
+  margin-right: 0.25rem !important;
+}
+
+.custom-me-0 {
+  margin-right: 0 !important;
+}
+
+/* Additional Styling for Icons */
+.custom-btn i {
+  color: white; /* Set icon color */
+  font-size: 20px; /* Adjust icon size */
+}
+
+.custom-btn:hover i {
+  color: rgb(149, 115, 50); /* Change icon color on hover */
+}
+
+/*Footer*/
+/*Footer*/
+.footer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+  justify-content: space-between;
+  padding: 40px;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+.footer div {
+  flex: 1;
+  min-width: 250px; /* Ensure a minimum width for better alignment on small screens */
+}
+
+.logo-container {
+  flex: 2;
+}
+
+.logo-container img {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.footer h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.footer p {
+  margin: 10px 0;
+  color: #666;
+  line-height: 1.6;
+  font-family: "satisfy", cursive;
+}
+
+.social-media-links {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding-top: 20px;
+}
+
+.social-media-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  background-color: rgb(140, 208, 140);
+  padding: 5px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-media-links a:hover {
+  background-color: wheat;
+  transform: scale(1.1);
+}
+
+.social-media-links img {
+  width: 32px;
+  height: 32px;
+}
+
+.input-group {
+  display: flex;
+  flex: 1;
+  padding-top: 20px;
+}
+
+.form-control {
+  border-radius: 5px 0 0 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.btn {
+  background-color: rgb(203, 158, 73); /* Button color */
+  color: white;
+  border: 1px solid rgb(203, 158, 73);
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f5deb3; /* Hover effect color */
+  border-color: #f5deb3;
+}
+
+.footer p,
+.footer h4 {
+  margin: 0;
+}
+
+/* New CSS for grouping headers and paragraphs */
+.footer .column {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+#second_h4 {
+  margin-top: 0; /* Adjust margin for the first header in each column */
+  padding-top: 50px;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 992px) {
+  .footer {
+    flex-direction: row; /* Keep row direction */
+    flex-wrap: wrap; /* Allow wrapping */
+    padding: 20px;
+  }
+
+  .footer div {
+    flex: 1 1 50%; /* Allow columns to take 50% of the width on smaller screens */
+    min-width: 300px; /* Minimum width for better alignment */
+  }
+
+  .footer h4 {
+    font-size: 16px;
+  }
+
+  .footer p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer {
+    padding: 10px;
+  }
+
+  .footer div {
+    flex: 1 1 100%; /* Each div takes full width on very small screens */
+    padding: 10px; /* Add padding for spacing */
+  }
+
+  .column div h4 {
+    font-size: 14px;
+  }
+
+  .column div p {
+    font-size: 12px;
+  }
+
+  .social-media-links {
+    gap: 10px;
+  }
+
+  .social-media-links a {
+    width: 40px;
+  }
+
+  .social-media-links img {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/*footer_2*/
+.footer_2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background-color: wheat;
+  padding: 20px 100px;
+}
+
+/*RESPONSIVENESS*/

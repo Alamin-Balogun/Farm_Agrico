@@ -1,0 +1,57 @@
+:root {
+  --bg-color: #fff;
+  --text-color: #000;
+  --header-bg-color: #fff;
+  --sidebar-bg-color: #f8f9fa; /* Default sidebar background color */
+  --content-bg-color: #f0f2f5;
+  --footer-bg-color: #f8f9fa;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.header {
+  background-color: var(--header-bg-color);
+}
+
+.sidebar {
+  background-color: var(--sidebar-bg-color);
+  transition: background-color 0.3s ease; /* Smooth transition for background color change */
+}
+
+.content {
+  background-color: var(--content-bg-color);
+}
+
+.footer {
+  background-color: var(--footer-bg-color);
+}
+
+/* Dark mode styles */
+body.dark-mode {
+  --bg-color: #121212;
+  --text-color: #e0e0e0;
+  --header-bg-color: #1e1e1e;
+  --sidebar-bg-color: #1e1e1e; /* Dark mode sidebar background color */
+  --content-bg-color: #121212;
+  --footer-bg-color: #1e1e1e;
+}
+
+/* Dark mode styles for sidebar */
+body.dark-mode .nav-link {
+  color: #fff; /* Example: Change text color in sidebar for dark mode */
+}
+
+body.dark-mode .nav-link:hover {
+  color: #555; /* Gray color on hover in dark mode */
+}
+
+body.dark-mode .nav-link.active {
+  color: #fff; /* Example: Change text color in sidebar for dark mode */
+}
+
+body.dark-mode .nav-link.active {
+  color: #fff; /* Gray color on hover in dark mode */
+}
